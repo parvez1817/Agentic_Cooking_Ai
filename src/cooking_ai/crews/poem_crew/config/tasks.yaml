@@ -1,0 +1,39 @@
+food_search_task:
+  description: >
+    Research and identify the top 3 most popular and traditional food items 
+    currently trending in {country}. 
+  expected_output: >
+    A list of exactly three food names.
+  agent: food_searcher
+
+ingredient_finding_task:
+  description: >
+    For each of the 3 foods identified, find the complete list of ingredients.
+    IMPORTANT: You must keep the ingredients for each dish strictly separated. 
+    Do not combine them into one list. Format the output clearly by dish name.
+  expected_output: >
+    Three distinct sections, each titled with the food name followed by its 
+    specific ingredient list.
+  agent: ingredient_finder
+
+mixing_task:
+  description: >
+    Review the ingredient lists provided. For every single ingredient, 
+    assign a precise culinary measurement (e.g., 10g, 2 tablespoons, 1 cup). 
+    Maintain the separation between the three different foods.
+  expected_output: >
+    A structured list of ingredients with specific quantities for each of 
+    the 3 dishes.
+  agent: mixing_agent
+
+restaurant_search_task:
+  description: >
+    Use the specialty matcher tool.
+    Input: top foods from Crew A.
+    For each food:
+      - Match with info.json specialty
+      - If equal → return restaurant
+      - Else → "No restaurant found"
+  expected_output: >
+    List of matching restaurant names with specialties.    
+  agent: restaurant_finder

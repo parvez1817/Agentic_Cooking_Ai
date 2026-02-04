@@ -1,0 +1,39 @@
+
+[
+    {
+        "country": "India",
+        "city": "Hyderabad",
+        "restaurants": [
+            {
+                "name": "Bhai Amma Biriyani",
+                "specialty": "Grilled Chicken Salad",
+                "rating": 4.6
+            },
+            {
+                "name": "Royal Nizam Kitchen",
+                "specialty": "Roasted Vegetable Soup",
+                "rating": 4.5
+            },
+            {
+                "name": "Food Truck",
+                "specialty": "Pan-Seared Salmon with Lemon Butter",
+                "rating": 4.3
+            },
+            {
+                "name": "Radha Hotel",
+                "specialty": "Idli",
+                "rating": 4.6
+            },
+            {
+                "name": "Pooja food",
+                "specialty": "Butter Chicken",
+                "rating": 4.1
+            },
+            {
+                "name": "Thallu Vandi",
+                "specialty": "Masala Dosa",
+                "rating": 4.8
+            }
+        ]
+    }
+]

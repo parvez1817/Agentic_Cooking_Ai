@@ -1,0 +1,23 @@
+[project]
+name = "cooking_ai"
+version = "0.1.0"
+description = "cooking_ai using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.8.1",
+    "litellm>=1.75.3",
+]
+
+[project.scripts]
+kickoff = "cooking_ai.main:kickoff"
+run_crew = "cooking_ai.main:kickoff"
+plot = "cooking_ai.main:plot"
+run_with_trigger = "cooking_ai.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "flow"

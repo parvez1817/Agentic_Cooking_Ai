@@ -1,0 +1,49 @@
+# Environment
+.env
+.env.*
+.venv/
+venv/
+lib/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# CrewAI / Agentic AI
+crewai_traces/
+knowledge/cache/
+agent_memory/
+vectorstore/
+chroma/
+faiss_index/
+
+# Logs
+*.log
+logs/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.cache/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# UV / Poetry / Build tools
+uv.lock
+.poetry.lock
+
+# IDE
+.vscode/
+.idea/
+
+# Temp
+tmp/
+temp/
